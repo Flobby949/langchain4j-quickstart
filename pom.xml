@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>langchain4j-01-helloworld</module>
+        <module>langchain4j-02-springboot</module>
     </modules>
 
     <properties>
