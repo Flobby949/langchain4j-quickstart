@@ -16,6 +16,7 @@
         <module>langchain4j-05-stream</module>
         <module>langchain4j-06-memory</module>
         <module>langchain4j-07-prompt</module>
+        <module>langchain4j-08-persistence</module>
     </modules>
 
     <properties>
