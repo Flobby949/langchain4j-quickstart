@@ -15,6 +15,7 @@
         <module>langchain4j-04-multimodal</module>
         <module>langchain4j-05-stream</module>
         <module>langchain4j-06-memory</module>
+        <module>langchain4j-07-prompt</module>
     </modules>
 
     <properties>
