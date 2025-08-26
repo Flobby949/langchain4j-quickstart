@@ -29,7 +29,7 @@ public class QdrantConfig {
     private QdrantConfig() {}
 
 
-    public static QdrantClient getQdrantClient() {
+    public static void initQdrantClient() {
         if (qdrantClient == null) {
                     QdrantGrpcClient.Builder clientBuilder =
                             QdrantGrpcClient.newBuilder(host, grpcPort, false);
@@ -40,7 +40,6 @@ public class QdrantConfig {
                         .setSize(1024)
                         .build()
         );
-        return qdrantClient;
     }
 
     public static EmbeddingStore<TextSegment> getEmbeddingStore() {

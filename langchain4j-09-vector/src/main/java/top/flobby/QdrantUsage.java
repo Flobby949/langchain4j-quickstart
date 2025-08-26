@@ -16,13 +16,13 @@ import java.util.List;
 import java.util.Scanner;
 import java.util.concurrent.CountDownLatch;
 
-public class Main {
+public class QdrantUsage {
     public static void main(String[] args) {
         loadEnv();
 
         LLMChatModel instance = LLMChatModel.getInstance();
 
-        QdrantConfig.getQdrantClient();
+        QdrantConfig.initQdrantClient();
         EmbeddingStore<TextSegment> embeddingStore = QdrantConfig.getEmbeddingStore();
 
         EmbeddingModel embeddingModel = instance.getEmbeddingModel();
