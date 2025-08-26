@@ -12,6 +12,8 @@
         <module>langchain4j-01-helloworld</module>
         <module>langchain4j-02-springboot</module>
         <module>langchain4j-03-low-high-api</module>
+        <module>langchain4j-04-multimodal</module>
+        <module>langchain4j-05-stream</module>
     </modules>
 
     <properties>
