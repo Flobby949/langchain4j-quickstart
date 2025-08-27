@@ -18,6 +18,7 @@
         <module>langchain4j-07-prompt</module>
         <module>langchain4j-08-persistence</module>
         <module>langchain4j-09-vector</module>
+        <module>langchain4j-10-rag</module>
     </modules>
 
     <properties>
